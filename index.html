@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Surada Harish - Professional Portfolio Website. Computer Science Graduate & Full Stack Developer.">
+    <title>Surada Harish | Immersive Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <!-- Preloader Screen -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <h2>HARISH.<span>SURADA</span></h2>
+            <p>Loading Futuristic Experience...</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor & Mouse Glow Trail -->
+    <div class="custom-cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- Scroll Progress Bar -->
+    <div id="scroll-progress"></div>
+
+    <!-- Background Particle Canvas Elements & Overlays -->
+    <div class="bg-gradient-overlay"></div>
+    <div class="moving-glow-ball ball-1"></div>
+    <div class="moving-glow-ball ball-2"></div>
+
+    <!-- STICKY NAVBAR -->
+    <header id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">HARISH<span>.S</span></a>
+            <nav class="nav-links">
+                <a href="#hero" class="nav-item active">Home</a>
+                <a href="#about" class="nav-item">About</a>
+                <a href="#skills" class="nav-item">Skills</a>
+                <a href="#education" class="nav-item">Education</a>
+                <a href="#projects" class="nav-item">Projects</a>
+                <a href="#certificates" class="nav-item">Certificates</a>
+                <a href="#resume" class="nav-item">Resume</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <div class="hero-container">
+            <div class="hero-text-side">
+                <p class="hero-welcome">WELCOME TO MY TECH SPHERE</p>
+                <h1 class="hero-name">SURADA HARISH</h1>
+                <h2 class="hero-title">I am a <span id="typing-text"></span></h2>
+                <p class="hero-intro">
+                    Motivated Computer Science graduate with strong foundations in Java, Python, web technologies, and scalable application development.
+                </p>
+                <div class="hero-buttons">
+                    <a href="resume.pdf" download="Surada_Harish_Resume.pdf" class="btn btn-primary"><i class="fas fa-file-download"></i> Download CV</a>
+                    <a href="#contact" class="btn btn-secondary"><i class="fas fa-paper-plane"></i> Hire Me</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://linkedin.com/in/harishsurada" target="_blank" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Harish Surada" target="_blank" class="social-icon" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="mailto:harishsuarada4455@gmail.com" class="social-icon" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image-side">
+                <div class="image-wrapper-glow">
+                    <div class="profile-placeholder-graphic">
+                        <i class="fas fa-code-branch neon-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION (3D FLIP CARD) -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-heading">About Me</h2>
+            <div class="flip-card-container card-3d">
+                <div class="flip-card-inner" id="about-card">
+                    <!-- Front Side -->
+                    <div class="flip-card-front glass-card">
+                        <div class="card-icon-header"><i class="fas fa-user-astronaut"></i></div>
+                        <h3>Career Objective</h3>
+                        <p class="objective-text">
+                            Seeking an entry-level software development role to contribute to scalable applications while continuously enhancing technical skills and leveraging structural frameworks.
+                        </p>
+                        <div class="click-hint"><i class="fas fa-sync-alt"></i> Click Card to Reveal Personal Details</div>
+                    </div>
+                    <!-- Back Side -->
+                    <div class="flip-card-back glass-card">
+                        <h3>Personal Profile</h3>
+                        <div class="details-grid">
+                            <div class="detail-item"><strong><i class="fas fa-map-marker-alt"></i> Location:</strong> Visakhapatnam, India</div>
+                            <div class="detail-item"><strong><i class="fas fa-language"></i> Languages:</strong> English, Hindi, Telugu</div>
+                            <div class="detail-item"><strong><i class="fas fa-brain"></i> Competencies:</strong> Problem Solving, Team Collaboration</div>
+                            <div class="detail-item"><strong><i class="fas fa-gamepad"></i> Interests:</strong> Open Source, Logic Puzzles, Algorithm Optimization</div>
+                        </div>
+                        <div class="click-hint"><i class="fas fa-sync-alt"></i> Click Card to Flip Back</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <div class="container">
+            <h2 class="section-heading">Technical Expertise</h2>
+            <div class="skills-grid">
+                <!-- Skill Card 1 -->
+                <div class="skill-flip-card card-3d">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front glass-card">
+                            <i class="fab fa-java skill-icon text-orange"></i>
+                            <h3>Java Core</h3>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" data-progress="85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card-back glass-card">
+                            <h4>Java Development</h4>
+                            <p>Deep knowledge in Object-Oriented Programming (OOP) principles, algorithmic design patterns, and debugging.</p>
+                            <span class="badge">OOP Concepts</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill Card 2 -->
+                <div class="skill-flip-card card-3d">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front glass-card">
+                            <i class="fab fa-python skill-icon text-blue"></i>
+                            <h3>Python</h3>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" data-progress="80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card-back glass-card">
+                            <h4>Python Basics & AI</h4>
+                            <p>Experienced in writing neat functional models. Utilized for data handling and machine learning logic architectures.</p>
+                            <span class="badge">DistilBERT</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill Card 3 -->
+                <div class="skill-flip-card card-3d">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front glass-card">
+                            <i class="fab fa-js-square skill-icon text-yellow"></i>
+                            <h3>Web Tech</h3>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" data-progress="90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card-back glass-card">
+                            <h4>Frontend Pipeline</h4>
+                            <p>Developing responsive systems using standard HTML5 modules, precise layout mechanics through CSS3, and dynamic interactivity with JavaScript.</p>
+                            <span class="badge">HTML5 / CSS3 / JS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill Card 4 -->
+                <div class="skill-flip-card card-3d">
+                    <div class="skill-card-inner">
+                        <div class="skill-card-front glass-card">
+                            <i class="fas fa-database skill-icon text-cyan"></i>
+                            <h3>Databases</h3>
+                            <div class="progress-bar-container">
+                                <div class="progress-bar" data-progress="75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-card-back glass-card">
+                            <h4>Relational Design</h4>
+                            <p>Proficient data extraction execution utilizing standard MySQL structures, entity management schemas, and testing operations.</p>
+                            <span class="badge">MySQL Queries</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section id="education">
+        <div class="container">
+            <h2 class="section-heading">Education History</h2>
+            <div class="timeline animate-timeline">
+                <!-- Timeline Item 1 -->
+                <div class="timeline-block item-left card-3d">
+                    <div class="timeline-point"><i class="fas fa-graduation-cap"></i></div>
+                    <div class="timeline-inner-card">
+                        <div class="card-front glass-card">
+                            <span class="duration-badge">Graduation</span>
+                            <h3>B.Sc - Computer Science</h3>
+                            <h4>Aditya Degree College</h4>
+                            <div class="metric-circle"><span class="counter" data-target="75">0</span>%</div>
+                        </div>
+                        <div class="card-back glass-card">
+                            <h4>Academic Highlights</h4>
+                            <p>Location: Visakhapatnam</p>
+                            <p>Focused fully on structural core programming paradigms, relational architecture engineering, and systems prototyping.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Timeline Item 2 -->
+                <div class="timeline-block item-right card-3d">
+                    <div class="timeline-point"><i class="fas fa-school"></i></div>
+                    <div class="timeline-inner-card">
+                        <div class="card-front glass-card">
+                            <span class="duration-badge">Intermediate</span>
+                            <h3>MPC Stream</h3>
+                            <h4>Narayana Junior College</h4>
+                            <div class="metric-circle"><span class="counter" data-target="57">0</span>%</div>
+                        </div>
+                        <div class="card-back glass-card">
+                            <h4>Foundations</h4>
+                            <p>Strong core emphasis built toward higher mathematics calculation matrices, analytical structural logic processing, and physics mechanics frameworks.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Timeline Item 3 -->
+                <div class="timeline-block item-left card-3d">
+                    <div class="timeline-point"><i class="fas fa-certificate"></i></div>
+                    <div class="timeline-inner-card">
+                        <div class="card-front glass-card">
+                            <span class="duration-badge">Schooling</span>
+                            <h3>SSC Board</h3>
+                            <h4>MNR High School</h4>
+                            <div class="metric-circle"><span class="counter" data-target="90">0</span>%</div>
+                        </div>
+                        <div class="card-back glass-card">
+                            <h4>Primary Records</h4>
+                            <p>Graduated with high honors tier score matrix. Showed early affinity toward analytical computing frameworks and technical problem solving.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section id="projects">
+        <div class="container">
+            <h2 class="section-heading">Academic Projects</h2>
+            <div class="projects-wrapper">
+                <!-- Project 1 -->
+                <div class="project-flip-card card-3d">
+                    <div class="project-inner">
+                        <div class="project-front glass-card">
+                            <div class="project-img-placeholder"><i class="fas fa-route"></i></div>
+                            <h3>Skill Path Portal</h3>
+                            <p class="proj-short-desc">Responsive programmatic education mapping deployment system built dynamically.</p>
+                            <div class="tech-row"><span>HTML5</span><span>CSS3</span><span>JS Core</span></div>
+                        </div>
+                        <div class="project-back glass-card">
+                            <h4>Detailed Architecture</h4>
+                            <p>Provides robust engineering pathways with responsive layout structural systems, logic route mapping configurations, session management variables, and verified guest operational pipelines.</p>
+                            <div class="card-links">
+                                <a href="https://github.com/Harish Surada" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-flip-card card-3d">
+                    <div class="project-inner">
+                        <div class="project-front glass-card">
+                            <div class="project-img-placeholder"><i class="fas fa-chart-pie"></i></div>
+                            <h3>Sentiment Analytics</h3>
+                            <p class="proj-short-desc">NLP calculation classification script leveraging deep matrix model automation.</p>
+                            <div class="tech-row"><span>Python</span><span>DistilBERT</span><span>IMDb Core</span></div>
+                        </div>
+                        <div class="project-back glass-card">
+                            <h4>Detailed Architecture</h4>
+                            <p>Trained logic engine executing classification vectors sorting IMDb records efficiently into standard sentiment parameters with optimized ~88% precision score matrix.</p>
+                            <div class="card-links">
+                                <a href="https://github.com/Harish Surada" target="_blank" class="btn btn-sm"><i class="fab fa-github"></i> Source</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates">
+        <div class="container">
+            <h2 class="section-heading">Certifications & Experience</h2>
+            <div class="cert-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card card-3d">
+                    <div class="cert-inner">
+                        <div class="cert-front glass-card">
+                            <i class="fas fa-laptop-code cert-icon"></i>
+                            <h3>Full Stack Intern</h3>
+                            <p>GenZ EducateWing</p>
+                        </div>
+                        <div class="cert-back glass-card">
+                            <h4>Skills Acquired</h4>
+                            <p>Hands-on engineering application deployment, design structure iterations, and integration loops.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 2 -->
+                <div class="cert-card card-3d">
+                    <div class="cert-inner">
+                        <div class="cert-front glass-card">
+                            <i class="fab fa-node-js cert-icon"></i>
+                            <h3>MERN Internship</h3>
+                            <p>Aditya Degree College / Adhoc Network</p>
+                        </div>
+                        <div class="cert-back glass-card">
+                            <h4>Skills Acquired</h4>
+                            <p>Full stack framework structural configurations, MongoDB schema patterns, backend engine scripting.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 3 -->
+                <div class="cert-card card-3d">
+                    <div class="cert-inner">
+                        <div class="cert-front glass-card">
+                            <i class="fab fa-java cert-icon"></i>
+                            <h3>Core Java Certified</h3>
+                            <p>Datapro Computers</p>
+                        </div>
+                        <div class="cert-back glass-card">
+                            <h4>Skills Acquired</h4>
+                            <p>OOP implementation principles, exception structures, logic handling algorithms, entity testing.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Cert 4 -->
+                <div class="cert-card card-3d">
+                    <div class="cert-inner">
+                        <div class="cert-front glass-card">
+                            <i class="fab fa-python cert-icon"></i>
+                            <h3>Python Essentials</h3>
+                            <p>Cisco Networking Academy</p>
+                        </div>
+                        <div class="cert-back glass-card">
+                            <h4>Skills Acquired</h4>
+                            <p>Object modeling patterns, complex structural data types, automation scripts execution parameters.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS SECTION -->
+    <section id="achievements">
+        <div class="container">
+            <h2 class="section-heading">Milestones & Achievements</h2>
+            <div class="achieve-timeline">
+                <div class="achieve-item glass-card">
+                    <div class="achieve-icon"><i class="fas fa-trophy"></i></div>
+                    <div class="achieve-info">
+                        <h3>Advanced Web Tech Hackathon</h3>
+                        <p>Participated in high-intensity structural prototyping sprint building production layout blueprints.</p>
+                    </div>
+                </div>
+                <div class="achieve-item glass-card">
+                    <div class="achieve-icon"><i class="fas fa-code"></i></div>
+                    <div class="achieve-info">
+                        <h3>Coding Platform Footprint</h3>
+                        <p>Active logic problem solver regularly tracking data puzzles inside LeetCode and HackerRank frameworks.</p>
+                    </div>
+                </div>
+                <div class="achieve-item glass-card">
+                    <div class="achieve-icon"><i class="fas fa-users"></i></div>
+                    <div class="achieve-info">
+                        <h3>College Coding Club</h3>
+                        <p>Core collaborative programming club member reviewing software optimizations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESUME PREVIEW SECTION -->
+    <section id="resume">
+        <div class="container">
+            <h2 class="section-heading">Professional Resume</h2>
+            <div class="resume-wrapper glass-card">
+                <div class="resume-header-mock">
+                    <div class="mock-circle-btns"><span></span><span></span><span></span></div>
+                    <p>SURADA_HARISH_CV.pdf</p>
+                </div>
+                <div class="resume-body-preview">
+                    <h3>SURADA HARISH</h3>
+                    <p class="subtitle-preview">Computer Science Graduate | Software Engineer Specialist</p>
+                    <hr class="preview-hr">
+                    <p><strong>Technical Core:</strong> Java, Python, C, HTML5, CSS3, JavaScript, MySQL Relational Layouts.</p>
+                    <p><strong>Proven Projects:</strong> Skill Path Portal Management Module, DistilBERT Sentiment Logic Analysis Core.</p>
+                </div>
+                <div class="resume-actions-row">
+                    <a href="resume.pdf" download="Surada_Harish_Resume.pdf" class="btn btn-primary"><i class="fas fa-cloud-download-alt"></i> Download Official PDF</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-heading">Initiate Connection</h2>
+            <div class="contact-grid">
+                <div class="contact-details-panel glass-card">
+                    <h3>Direct Communication channels</h3>
+                    <p>Ready to deploy standard skills immediately on competitive client teams.</p>
+                    <div class="info-link-item">
+                        <i class="fas fa-envelope-open-text"></i>
+                        <div>
+                            <span>Email Address</span>
+                            <p>harishsuarada4455@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-link-item">
+                        <i class="fas fa-phone-volume"></i>
+                        <div>
+                            <span>Mobile Line</span>
+                            <p>+91 7013453559</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form glass-card" id="portfolio-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="frm-name">Your Name</label>
+                        <input type="text" id="frm-name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="frm-email">Your Email Address</label>
+                        <input type="email" id="frm-email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="frm-subject">Subject Matrix</label>
+                        <input type="text" id="frm-subject" name="subject" placeholder="Opportunities / Discussion" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="frm-msg">Message Block</label>
+                        <textarea id="frm-msg" name="message" rows="5" placeholder="Write your project requirements here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                        <span>Send Message <i class="fas fa-paper-plane"></i></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER WITH WAVE ANIMATION EFFECT -->
+    <footer>
+        <div class="wave-container">
+            <svg class="waves-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 24 150 28" preserveAspectRatio="none" shape-rendering="auto">
+                <defs>
+                    <path id="gentle-wave" d="M-160 44c30 0 58-18 88-18s58 18 88 18 58-18 88-18 58 18 88 18v44h-352z" />
+                </defs>
+                <g class="parallax-waves">
+                    <use href="#gentle-wave" x="48" y="0" fill="rgba(37, 99, 235, 0.3)" />
+                    <use href="#gentle-wave" x="48" y="3" fill="rgba(56, 189, 248, 0.2)" />
+                    <use href="#gentle-wave" x="48" y="5" fill="rgba(15, 23, 42, 0.6)" />
+                    <use href="#gentle-wave" x="48" y="7" fill="var(--footer-wave-base)" />
+                </g>
+            </svg>
+        </div>
+        <div class="footer-content-wrapper">
+            <div class="footer-socials-row">
+                <a href="https://linkedin.com/in/harishsurada" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/Harish Surada" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="copyright-txt">&copy; 2026 Surada Harish. Crafted from Visakhapatnam, India.</p>
+        </div>
+        <!-- Floating Back To Top Trigger -->
+        <a href="#hero" id="back-to-top" aria-label="Back to Top"><i class="fas fa-arrow-up"></i></a>
+    </footer>
+
+    <!-- GSAP Libraries for Premium Animation Layout Core -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Custom Engine JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
